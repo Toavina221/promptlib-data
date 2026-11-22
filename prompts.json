@@ -1,6 +1,22 @@
 {
   "prompts": [
     {
+      "id": "e3f04649-9f3c-4b0f-aa38-a7c02379c965",
+      "title": "Double Exposure Mural Portrait",
+      "category": "Photography",
+      "famille": "Other",
+      "axis": "style",
+      "subSection": "Cinematic Portrait",
+      "tags": [
+        "doubleexposure",
+        "mural"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/Toavina221/promptlib-data/main/images/2026-11/b9d3591d-3fbd-4354-908e-b89ab84a638c.jpg",
+      "prompt": "A creative double-exposure style portrait featuring the person in the photo twice within the same composition. In the foreground, the person sits cross-legged on a dark, smooth floor, facing forward with a relaxed and dreamy expression, looking slightly up and to the side. They are resting their chin gently on one hand, with their elbow supported by their knee. The person wears a plain black long-sleeved sweater, light grey rolled-up jeans, and clean white sneakers. Their dark hair is styled in two braided pigtails falling over their shoulders. Behind the seated figure, a large, oversized grayscale version of the same person's face dominates the background, as if painted or projected onto a textured wall. This giant monochrome portrait shows the person with a soft, warm smile, also resting their face against their hand. The background itself is a collage of layered, aged paper textures in muted [BACKGROUND_TONE: beige and grey] tones, with abstract geometric shapes, torn edges, and bold black brushstrokes scattered across the surface. In the upper left corner, delicate handwritten text reads \"He generated note something to miracle it drought in the love.\" with a small drawn heart beneath it. The overall atmosphere is artistic, introspective, and editorial, blending realism with graphic design elements. Adapt the subject's gender, body type, and appearance to match the person in the uploaded photo exactly. If the person is a man, generate a man; if a woman, generate a woman. Do not change their gender. Keep the person's face and identity exactly the same as in the photo, preserving their exact facial structure, hairstyle, hairline, forehead shape, eyebrows, eye shape, nose structure, lips, jawline, skin tone, facial texture and natural appearance exactly as shown. Do not beautify, smooth skin, cartoonize, or replace their face with a different person. Identity preservation is the highest priority. Ensure absolute anatomical correctness for the visible portion only: exactly one head, one neck, two shoulders, two arms, two hands with five fingers each, two legs, two feet, and full torso. No extra limbs, no duplicated hands, no floating fingers, no missing fingers, no missing body parts within the visible framing, and no distorted anatomy. Every limb and every finger must be correctly attached to the body and naturally positioned. Do not add any body parts that are not visible in the original photo.",
+      "createdAt": "2026-10-14T06:24:54.687Z",
+      "locked": false
+    },
+    {
       "id": "261a684e-1078-4bdc-a04a-77733a8616da",
       "title": "Western Woman Illustration with Winking Eye",
       "category": "Illustration",
