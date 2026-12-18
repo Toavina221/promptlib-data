@@ -1,6 +1,22 @@
 {
   "prompts": [
     {
+      "id": "8e4d3399-27c2-446c-9c64-5e647d73fe09",
+      "title": "90s Vintage Film Portrait",
+      "category": "Vintage / Retro",
+      "famille": "Other",
+      "axis": "style",
+      "subSection": "Polaroid Style",
+      "tags": [
+        "vintage",
+        "portrait"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/Toavina221/promptlib-data/main/images/2026-12/55837c4b-c9cb-4135-91ea-69cc763f3d0d.jpg",
+      "prompt": "A vintage, retro-style portrait of the person in the photo, captured from the chest up. The subject is looking slightly off to the side with a confident, serious, and slightly nostalgic expression, their lips softly parted. They have voluminous, dark brown wavy hair styled in a classic 1990s blowout. They are wearing a structured [JACKET_COLOR: red] blazer over a black top, accessorized with large gold hoop earrings and a delicate gold chain necklace featuring an oval [PENDANT_COLOR: black] pendant. The background is a softly blurred, warm indoor scene with glowing amber bokeh lights. The image has a distinct vintage film aesthetic, featuring a faded warm color palette, visible paper texture, subtle scratches, and film grain, resembling a retro magazine photograph or a vintage polaroid. Adapt the subject's gender, body type, and appearance to match the person in the uploaded photo exactly. If the person is a man, generate a man; if a woman, generate a woman. Do not change their gender. Keep the person's face and identity exactly the same as in the photo, preserving their exact facial structure, hairstyle, hairline, forehead shape, eyebrows, eye shape, nose structure, lips, jawline, skin tone, facial texture and natural appearance exactly as shown. Do not beautify, smooth skin, cartoonize, or replace their face with a different person. Identity preservation is the highest priority. Ensure absolute anatomical correctness for the visible portion only: exactly one head, one neck, two shoulders, and upper torso. No extra limbs, no duplicated hands, no floating fingers, no missing fingers, no missing body parts within the visible framing, and no distorted anatomy. Do not add any body part that is not visible in the original photo (no arms, no hands, no legs, no feet).",
+      "createdAt": "2026-10-27T11:34:58.586Z",
+      "locked": false
+    },
+    {
       "id": "5483067d-0055-4913-96f1-98a21d5061c1",
       "title": "Cinematic Santa Claus Portrait with Red Accents",
       "category": "Events",
