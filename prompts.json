@@ -1,6 +1,22 @@
 {
   "prompts": [
     {
+      "id": "268db132-d1a4-41b0-9c31-8b0444c09fbd",
+      "title": "Sunset Hilltop Reflection Poster with 2027 New Beginning Typography",
+      "category": "Typography & Poster",
+      "famille": "Other",
+      "axis": "style",
+      "subSection": "Typography Poster",
+      "tags": [
+        "Typography Poster",
+        "Sunset Reflection"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/Toavina221/promptlib-data/main/images/2026-12/bdea3902-6dbb-478b-b6ae-230f7d58de37.jpg",
+      "prompt": "A warm, cinematic typography poster featuring the exact person in the photo sitting relaxed on a grassy hilltop at sunset, captured in a three-quarter side view facing left, with their knees drawn up and both arms resting gently across the knees. The subject wears dark rectangular sunglasses, a thick black chunky-knit sweater, loose beige cargo trousers, and white lace-up sneakers, with their hair gathered in a natural messy updo and a small hoop earring visible. The background shows layered misty mountain silhouettes fading into a glowing orange and soft pink sunset sky, with a bright low sun on the left horizon and a single small bird soaring high in the upper sky. The exact natural skin tone, facial texture, and recognizable features must remain perfectly intact and clearly identifiable despite the warm golden backlighting and sunglasses. Across the upper portion of the poster, bold minimalist black typography is integrated into the sky: a small uppercase line reading [HEADER_TEXT: THANK YOU FOR THE LESSONS], a very large bold sans-serif [YEAR_TEXT: 2027] with a soft translucent smoky numeral 6 fading behind its upper right, and a smaller spaced uppercase line below reading [FOOTER_TEXT: A NEW BEGINNING]. Crucially, the sunglasses must sit naturally and preserve the exact shape of the subject's forehead, eyebrows, nose bridge, cheeks, and jawline without distorting their facial geometry. Adapt the subject's gender, body type, and appearance to match the person in the uploaded photo exactly. If the person is a man, generate a man; if a woman, generate a woman. Do not change their gender. Keep the person's face and identity exactly the same as in the photo, preserving their exact facial structure, hairstyle, hairline, forehead shape, eyebrows, eye shape, nose structure, lips, jawline, skin tone, facial texture and natural appearance exactly as shown. Do not beautify, smooth skin, cartoonize, or replace their face with a different person. Identity preservation is the highest priority. Ensure absolute anatomical correctness for the visible portion only: exactly one head, one neck, two shoulders, two arms, two hands with five fingers each, full torso, two legs, and two feet. No extra limbs, no duplicated hands, no floating fingers, no missing fingers, no missing body parts within the visible framing, and no distorted anatomy. Every limb and every finger must be correctly attached to the body and naturally positioned. Do not add any body part that is not visible in the original photo.",
+      "createdAt": "2026-12-30T06:10:30.474Z",
+      "locked": false
+    },
+    {
       "id": "a3260eba-174c-4426-8459-3b18733eccc7",
       "title": "Curly Red-Haired Woman Lying in a Daisy Meadow",
       "category": "Solo",
